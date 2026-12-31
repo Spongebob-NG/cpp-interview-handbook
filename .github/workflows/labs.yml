@@ -21,3 +21,18 @@ jobs:
           cmake -S . -B build -DCMAKE_CXX_COMPILER=${{ matrix.compiler }} -DCMAKE_BUILD_TYPE=Debug
           cmake --build build --parallel 2
           ctest --test-dir build --output-on-failure
+      - name: Repeat concurrency tests
+        run: ctest --test-dir build -R '^(pool|queue|publish|async)$' --repeat until-fail:20 --output-on-failure
+  sanitize:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check memory and undefined behavior
+        run: |
+          cmake -S . -B asan -DCMAKE_BUILD_TYPE=Debug -DCMAKE_CXX_COMPILER=clang++ \
+            -DCMAKE_CXX_FLAGS="-O1 -g -fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer"
+          cmake --build asan --parallel 2
+          ctest --test-dir asan --output-on-failure
