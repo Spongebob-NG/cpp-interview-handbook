@@ -40,7 +40,7 @@
 
 - [16 线程与条件变量](chapters/16-locks.md) · 传参、join、jthread、停止令牌、死锁、谓词、队列关闭
 - [17 内存模型与发布协议](chapters/17-atomics.md) · 数据竞争、happens-before、内存序、CAS、ABA、无锁、伪共享
-- 18 异步结果与协程（待写） · future、promise、async、packaged_task、线程池、协程帧与取消
+- [18 异步结果与协程](chapters/18-async.md) · future、promise、async、packaged_task、线程池、协程帧与取消
 
 ## 六　工程、项目与面试
 
