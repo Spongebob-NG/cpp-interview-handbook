@@ -2,7 +2,7 @@
 
 [回到导航](README.md)
 
-先确定项目的标准选项、编译器、标准库、目标架构。把问题分成语义要求、特定实现、某次运行观察三层。下面的条款链接指向滚动工作草案，含较新修订。核对历史版本时用 [C++17 N4659](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4659.pdf)、[C++20 N4861](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/n4861.pdf) 和 [C++23 N4950](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4950.pdf) 交叉查同名条款。草案与付费正式标准的版本须区分。
+先确定项目的标准选项、编译器、标准库、目标架构。把问题分成语义要求、特定实现、某次运行观察三层。下面的条款链接指向滚动工作草案，含较新修订。核对历史版本时用 [C++17 N4659](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4659.pdf)、[C++20 N4861](https://wg21.link/n4861) 和 [C++23 N4950](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4950.pdf) 交叉查同名条款。草案与付费正式标准的版本须区分。
 
 | 章节 | 定位入口 | 带着什么问题读 |
 |---|---|---|

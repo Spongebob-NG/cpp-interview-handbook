@@ -51,7 +51,7 @@ for (auto it = v.begin(); it != v.end(); ) {
 }
 ```
 
-erase 返回补上来的下一位置，删除分支不能再递增。对 vector 反复移动后缀最坏 O(n²)。批量过滤用下一节之后的 erase-remove，C++20 可用 std::erase_if。
+erase 返回补上来的下一位置，删除分支不能再递增。对 vector 反复移动后缀最坏 O(n²)。批量过滤用[第 14 章的 erase-remove](14-algorithms.md)，C++20 可用 std::erase_if。
 
 ---
 
