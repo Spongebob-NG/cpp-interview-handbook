@@ -75,4 +75,6 @@ ctest --test-dir build -C Debug -R scheduler -V
 
 - [手写值类型、独占指针与异常回滚](practice/resource.md)
 
+- [把条件变量、模板和 future 组装成有界线程池](practice/pool.md)
+
 [编写清单与恢复记录](PROGRESS.md)
