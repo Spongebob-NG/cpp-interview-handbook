@@ -4,7 +4,7 @@
 
 ## 当前断点
 
-已写至 15。下一步写 线程与条件变量。未结项包括实验编译、链接复核、来源核查和全书校读。
+已写至 16。下一步写 内存模型与发布协议。未结项包括实验编译、链接复核、来源核查和全书校读。
 
 ## 恢复步骤
 
@@ -30,7 +30,7 @@
 - [x] [13 按键查找与优先级](chapters/13-indexes.md)。map、哈希、rehash、比较器、堆、惰性删除、复杂度。
 - [x] [14 迭代器和算法](chapters/14-algorithms.md)。区间、二分、排序、erase-remove、投影、惰性视图。
 - [x] [15 失败路径也是接口](chapters/15-errors.md)。异常传播、noexcept、错误码、optional、variant、any、expected、解析。
-- [ ] 16 线程与条件变量（待写）。传参、join、jthread、停止令牌、死锁、谓词、队列关闭。
+- [x] [16 线程与条件变量](chapters/16-locks.md)。传参、join、jthread、停止令牌、死锁、谓词、队列关闭。
 - [ ] 17 内存模型与发布协议（待写）。数据竞争、happens-before、内存序、CAS、ABA、无锁、伪共享。
 - [ ] 18 异步结果与协程（待写）。future、promise、async、packaged_task、线程池、协程帧与取消。
 - [ ] 19 从头文件到可执行文件（待写）。翻译单元、ODR、inline、链接、动态库、ABI、PImpl、CMake、模块。

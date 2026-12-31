@@ -38,7 +38,7 @@
 
 ## 五　并发与异步
 
-- 16 线程与条件变量（待写） · 传参、join、jthread、停止令牌、死锁、谓词、队列关闭
+- [16 线程与条件变量](chapters/16-locks.md) · 传参、join、jthread、停止令牌、死锁、谓词、队列关闭
 - 17 内存模型与发布协议（待写） · 数据竞争、happens-before、内存序、CAS、ABA、无锁、伪共享
 - 18 异步结果与协程（待写） · future、promise、async、packaged_task、线程池、协程帧与取消
 
