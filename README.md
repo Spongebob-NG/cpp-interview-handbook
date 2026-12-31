@@ -71,4 +71,8 @@ ctest --test-dir build -C Debug -R scheduler -V
 - [22 机器人调度器走读](chapters/22-robot.md) · 状态机、所有权、优先级、取消、超时、过期回调、ROS2映射
 - [23 模拟面试与手写题](chapters/23-interview.md) · 口述推演、反例、追问、现场实现、测试设计、项目表达与自评
 
+## 专项训练
+
+- [手写值类型、独占指针与异常回滚](practice/resource.md)
+
 [编写清单与恢复记录](PROGRESS.md)
