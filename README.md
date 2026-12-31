@@ -22,7 +22,7 @@ ctest --test-dir build -C Debug --output-on-failure
 ctest --test-dir build -C Debug -R scheduler -V
 ```
 
-测试用断言比较行为，成功时程序通常不打印内容。想只练语言基础，可用 `g++ -std=c++17 examples/values.cpp -o values` 后运行。支持多套工具链时用不同构建目录。查看 [自动验证](https://github.com/Spongebob-NG/cpp-interview-handbook/actions/workflows/labs.yml) 和 [条款与资料索引](REFERENCES.md)。
+测试用断言比较行为，成功时程序通常不打印内容。想只练语言基础，可用 `g++ -std=c++17 examples/values.cpp -o values` 后运行。支持多套工具链时用不同构建目录。[已验证的 13 项实验](https://github.com/Spongebob-NG/cpp-interview-handbook/actions/runs/52979031504) 包含三组专项训练。每次修改源码、CMake 或工作流时自动运行。查看 [自动验证](https://github.com/Spongebob-NG/cpp-interview-handbook/actions/workflows/labs.yml) 和 [条款与资料索引](REFERENCES.md)。
 
 | 进入实验 | 要预测的结果 |
 |---|---|
