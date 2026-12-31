@@ -31,7 +31,7 @@
 
 ## 四　标准库与错误
 
-- 12 顺序容器与字符串（待写） · vector扩容、失效、异常保证、deque、list、array、string、适配器
+- [12 顺序容器与字符串](chapters/12-sequence.md) · vector扩容、失效、异常保证、deque、list、array、string、适配器
 - 13 按键查找与优先级（待写） · map、哈希、rehash、比较器、堆、惰性删除、复杂度
 - 14 迭代器和算法（待写） · 区间、二分、排序、erase-remove、投影、惰性视图
 - 15 失败路径也是接口（待写） · 异常传播、noexcept、错误码、optional、variant、any、expected、解析
