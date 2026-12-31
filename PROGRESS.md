@@ -4,7 +4,7 @@
 
 ## 当前断点
 
-已写至 13。下一步写 迭代器和算法。未结项包括实验编译、链接复核、来源核查和全书校读。
+已写至 14。下一步写 失败路径也是接口。未结项包括实验编译、链接复核、来源核查和全书校读。
 
 ## 恢复步骤
 
@@ -28,7 +28,7 @@
 - [x] [11 从闭包到任务队列](chapters/11-callbacks.md)。捕获、mutable、invoke、bind、类型擦除、只移动任务、回调寿命。
 - [x] [12 顺序容器与字符串](chapters/12-sequence.md)。vector扩容、失效、异常保证、deque、list、array、string、适配器。
 - [x] [13 按键查找与优先级](chapters/13-indexes.md)。map、哈希、rehash、比较器、堆、惰性删除、复杂度。
-- [ ] 14 迭代器和算法（待写）。区间、二分、排序、erase-remove、投影、惰性视图。
+- [x] [14 迭代器和算法](chapters/14-algorithms.md)。区间、二分、排序、erase-remove、投影、惰性视图。
 - [ ] 15 失败路径也是接口（待写）。异常传播、noexcept、错误码、optional、variant、any、expected、解析。
 - [ ] 16 线程与条件变量（待写）。传参、join、jthread、停止令牌、死锁、谓词、队列关闭。
 - [ ] 17 内存模型与发布协议（待写）。数据竞争、happens-before、内存序、CAS、ABA、无锁、伪共享。
