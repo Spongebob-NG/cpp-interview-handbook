@@ -46,7 +46,7 @@
 
 - [19 从头文件到可执行文件](chapters/19-build.md) · 翻译单元、ODR、inline、链接、动态库、ABI、PImpl、CMake、模块
 - [20 定位错误与性能瓶颈](chapters/20-diagnose.md) · 告警、GDB、Sanitizer、测试、基准、缓存、分配、延迟分位数
-- 21 Linux服务的资源边界（待写） · fd、TCP分帧、部分读写、epoll、背压、进程与线程、退出
+- [21 Linux服务的资源边界](chapters/21-linux.md) · fd、TCP分帧、部分读写、epoll、背压、进程与线程、退出
 - 22 机器人调度器走读（待写） · 状态机、所有权、优先级、取消、超时、过期回调、ROS2映射
 - 23 模拟面试与手写题（待写） · 口述推演、反例、追问、现场实现、测试设计、项目表达与自评
 
