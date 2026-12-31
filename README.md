@@ -21,7 +21,7 @@
 - [05 类如何维持不变量](chapters/05-objects.md) · 访问、this、构造顺序、拷贝与移动、特殊成员、RAII、异常安全
 - [06 从一块内存到一个对象](chapters/06-storage.md) · 存储期、生命周期、对齐、别名、new/delete、定位构造、分配器
 - [07 给每份资源指定负责人](chapters/07-ownership.md) · unique_ptr、删除器、控制块、别名构造、weak_ptr、循环引用
-- 08 多态与布局（待写） · 继承、覆盖与隐藏、切片、虚析构、纯虚、RTTI、多继承与ABI
+- [08 多态与布局](chapters/08-dispatch.md) · 继承、覆盖与隐藏、切片、虚析构、纯虚、RTTI、多继承与ABI
 
 ## 三　泛型与回调
 
