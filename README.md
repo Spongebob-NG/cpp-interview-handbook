@@ -9,6 +9,27 @@
 - 面试问容器选型，连读 12 至 14，再看 22 如何处理取消和旧任务。
 - 准备 Linux 与机器人岗位，读完 16 至 22 后合上资料做 23 的模拟面试。
 
+## 先跑通实验
+
+在仓库根目录使用支持 C++20 的编译器和 CMake 3.20 以上版本。无需 ROS 环境。正文的短代码按上下文省略了部分头文件、外围函数和业务类型。标为反例或故意漏步骤的片段用于推理。完整可构建程序在 [examples](examples/)。
+
+```bash
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug
+cmake --build build --parallel 2
+ctest --test-dir build -C Debug --output-on-failure
+ctest --test-dir build -C Debug -R scheduler -V
+```
+
+测试用断言比较行为，成功时程序通常不打印内容。想只练语言基础，可用 `g++ -std=c++17 examples/values.cpp -o values` 后运行。支持多套工具链时用不同构建目录。查看 [自动验证](https://github.com/Spongebob-NG/cpp-interview-handbook/actions/workflows/labs.yml) 和 [条款与资料索引](REFERENCES.md)。
+
+| 进入实验 | 要预测的结果 |
+|---|---|
+| [引用与移动](examples/values.cpp) · [模板批次](examples/generic.cpp) | 只做 move 转换后内容会变吗？超容量后原内容还在吗？ |
+| [共享所有权](examples/owners.cpp) · [区间算法](examples/ranges.cpp) | 外部回调还在，原对象何时销毁？二分空区间返回什么？ |
+| [阻塞队列](examples/queue.cpp) · [原子发布](examples/publish.cpp) | 关闭时能排空吗？读者何时可以访问普通字段？ |
+| [异步与协程](examples/async.cpp) · [网络分帧](examples/frames.cpp) | 异常在哪个线程抛出？同一字节流换切分方式会改变结果吗？ |
+| [调度器](examples/scheduler.cpp) · [LRU](examples/lru.cpp) | 复用任务 ID 时旧结果会误命中新任务吗？更新旧键后淘汰谁？ |
+
 ## 一　声明与调用
 
 - [01 读懂一条声明](chapters/01-types.md) · 声明与定义、作用域、内置类型、初始化、转换、行为分类

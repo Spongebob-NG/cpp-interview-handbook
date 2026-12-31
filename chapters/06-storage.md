@@ -44,3 +44,7 @@ struct Packet { char tag; std::uint32_t id; char flags; };
 3. 填充字节和字节序不属于协议。不要把 memcmp 当一般对象相等判断，更不能 memcpy 一个 vector 当深拷贝。应先检查长度，再按协议偏移逐字段解码。
 
 **性能追问**　每帧创建大量小对象怎么减少分配？先统计分配次数。可预留 vector 容量，或用 C++17 的 std::pmr::monotonic_buffer_resource 给一帧中的 pmr 容器集中供内存。单次释放通常不回收该块，先销毁依赖它的容器，再整体 release。只 clear 不够，容器可能仍持有容量。若超限不得向上游分配，用 null_memory_resource 作上游并设计失败策略。
+
+---
+
+[总导航](../README.md) · [下一章　给每份资源指定负责人](07-ownership.md)

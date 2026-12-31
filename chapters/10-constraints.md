@@ -76,3 +76,7 @@ struct Local : Step<Local> { void tick() {} };
 Local 完整对象包含 Step<Local> 子对象。调用 `Local{}.run()` 时通过约定转回 Local，在编译期绑定 tick。这叫 CRTP。若有人单独构造 Step<Local> 调用 run，向下转换前提就破坏了。可限制基类构造权限并友元指定 Derived。若只需要调用 tick，一个受约束的自由函数往往更简单。
 
 读错误的顺序：从自己触发实例化的调用点提取 T，再找第一处失败表达式，单独写 static_assert 验证类型和概念。最后再判断需要修改传参、约束还是算法。
+
+---
+
+[总导航](../README.md) · [下一章　从闭包到任务队列](11-callbacks.md)

@@ -55,3 +55,7 @@ struct Node : std::enable_shared_from_this<Node> {
 **线程安全问到哪一层？** 不同 shared_ptr 实例可并发操作同一所有权组。并发读写同一个指针变量需要同步，例如 C++20 的 atomic<shared_ptr<T>>。对 Node::count 的并发自增仍需互斥或原子。use_count 只是瞬间观察，不能拿它证明独占。最后一次释放可能在任意持有者线程发生，耗时析构要避开控制回路。
 
 [实验](../examples/owners.cpp) 把回调复制到外部，分别在 Node 销毁前后执行。预测第二次为何没有访问已释放对象。
+
+---
+
+[总导航](../README.md) · [下一章　多态与布局](08-dispatch.md)

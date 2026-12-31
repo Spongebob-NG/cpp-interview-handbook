@@ -55,3 +55,7 @@ auto cheap = points | std::views::filter([](const Point& p){return p.cost < 6;})
 sort 的第二个参数用默认比较器，第三个参数把每个对象投影为 cost。遍历 cheap 得到 2、3。管道只组合操作，通常不会马上分配结果数组。这里视图借用 points，不能从函数返回指向局部 points 的这种视图。filter 还可能缓存首个匹配位置。若要修改底层容器，先完成遍历，必要时重新创建视图。
 
 [验证边界](../examples/ranges.cpp) 枚举小规模有序输入，用标准 lower_bound 作对照。再想一想，若把 lo 更新改为 mid，哪一组输入会卡住？长度 1 且唯一元素小于 key 就足够。
+
+---
+
+[总导航](../README.md) · [下一章　失败路径也是接口](15-errors.md)

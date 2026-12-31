@@ -1,0 +1,11 @@
+/build*/
+/dbg/
+/asan/
+/tsan/
+/perf-build/
+/values
+/values.ii
+/values.s
+/values.o
+/values.exe
+/compile_commands.json

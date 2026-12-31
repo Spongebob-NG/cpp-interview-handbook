@@ -67,3 +67,7 @@ C++17 起第一种同类型纯右值直接构造结果，即使禁用拷贝和�
 **面试陷阱**　对 const string 执行 move 得到 const string&&，普通移动构造接收非 const 右值引用，结果常落到拷贝。只有移动、没有拷贝的类型则可能直接无法编译。
 
 [可运行实验](../examples/values.cpp) 用重载返回值和 static_assert 验证上述推导。试把 forward 换成 arg，观察哪条断言失败。
+
+---
+
+[总导航](../README.md) · [下一章　类如何维持不变量](05-objects.md)

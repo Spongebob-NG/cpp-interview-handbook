@@ -77,3 +77,7 @@ Kind<double> 走主模板，Kind<int*> 匹配一族指针的偏特化，Kind<cha
 写下 `Batch<int>` 并不表示所有成员函数体立刻生成机器码。通常在需要完整类型或用到具体操作时才实例化。因此项目常把定义放头文件或由头文件包含 .tpp。若类型集合封闭，可在头文件 `extern template class Batch<int,8>;`，在有定义的一个源文件 `template class Batch<int,8>;`。成员模板 add 的具体参数组合还要另行处理。仅把实现移入 cpp，调用端常出现未定义引用。
 
 [实验](../examples/generic.cpp) 在满容量时验证异常路径。改成 `b.add("single")`，看包长度如何变，尝试在类外定义漏掉第二行 template，再从首条错误还原作用域。
+
+---
+
+[总导航](../README.md) · [下一章　编译期选择](10-constraints.md)
