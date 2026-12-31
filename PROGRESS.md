@@ -4,7 +4,7 @@
 
 ## 当前断点
 
-已写至 10。下一步写 从闭包到任务队列。未结项包括实验编译、链接复核、来源核查和全书校读。
+已写至 11。下一步写 顺序容器与字符串。未结项包括实验编译、链接复核、来源核查和全书校读。
 
 ## 恢复步骤
 
@@ -25,7 +25,7 @@
 - [x] [08 多态与布局](chapters/08-dispatch.md)。继承、覆盖与隐藏、切片、虚析构、纯虚、RTTI、多继承与ABI。
 - [x] [09 拆开项目里的模板](chapters/09-templates.md)。实例化、特化、依赖名、推导、变参、折叠、CTAD。
 - [x] [10 编译期选择](chapters/10-constraints.md)。SFINAE、类型萃取、void_t、if constexpr、Concepts、constexpr、CRTP。
-- [ ] 11 从闭包到任务队列（待写）。捕获、mutable、invoke、bind、类型擦除、只移动任务、回调寿命。
+- [x] [11 从闭包到任务队列](chapters/11-callbacks.md)。捕获、mutable、invoke、bind、类型擦除、只移动任务、回调寿命。
 - [ ] 12 顺序容器与字符串（待写）。vector扩容、失效、异常保证、deque、list、array、string、适配器。
 - [ ] 13 按键查找与优先级（待写）。map、哈希、rehash、比较器、堆、惰性删除、复杂度。
 - [ ] 14 迭代器和算法（待写）。区间、二分、排序、erase-remove、投影、惰性视图。

@@ -27,7 +27,7 @@
 
 - [09 拆开项目里的模板](chapters/09-templates.md) · 实例化、特化、依赖名、推导、变参、折叠、CTAD
 - [10 编译期选择](chapters/10-constraints.md) · SFINAE、类型萃取、void_t、if constexpr、Concepts、constexpr、CRTP
-- 11 从闭包到任务队列（待写） · 捕获、mutable、invoke、bind、类型擦除、只移动任务、回调寿命
+- [11 从闭包到任务队列](chapters/11-callbacks.md) · 捕获、mutable、invoke、bind、类型擦除、只移动任务、回调寿命
 
 ## 四　标准库与错误
 
