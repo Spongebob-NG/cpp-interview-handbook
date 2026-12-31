@@ -77,4 +77,6 @@ ctest --test-dir build -C Debug -R scheduler -V
 
 - [把条件变量、模板和 future 组装成有界线程池](practice/pool.md)
 
+- [从真实风格的接口读懂现代 C++ 项目](practice/reading.md)
+
 [编写清单与恢复记录](PROGRESS.md)
